@@ -1,0 +1,13 @@
+{
+    "name": "backend-dog-club",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "start": "node backend-szatomi.js"
+    },
+    "dependencies": {
+        "express": "^5.3.0",
+        "mysql2": "^3.26.0"
+    }
+}

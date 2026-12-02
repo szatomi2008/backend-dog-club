@@ -1,0 +1,10 @@
+services:
+    db:
+        image: mysql:8.4
+        environment:
+            MYSQL_ALLOW_EMPTY_PASSWORD: "yes"
+        command: --character-set-server=utf8mb4 --collation-server=utf8mb4_hungarian_ci
+        ports:
+            - "127.0.0.1:${DB_PORT:-3306}:3306"
+        volumes:
+            - ./dog_club.sql:/docker-entrypoint-initdb.d/dog_club.sql:ro
